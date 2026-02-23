@@ -1,0 +1,20 @@
+services:
+  wireguard:
+    build: .
+    container_name: wg
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ./wg.conf:/config/wg_confs/wg0.conf:ro
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    container_name: nginx
+    network_mode: host
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - wireguard
+    restart: unless-stopped

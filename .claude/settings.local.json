@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker network:*)",
+      "Bash(docker logs:*)",
+      "Bash(docker-compose build:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker-compose restart:*)",
+      "Bash(chmod:*)",
+      "Bash(bash:*)",
+      "Bash(sudo wg show:*)",
+      "Bash(sudo cp:*)",
+      "Bash(sudo chmod:*)",
+      "Bash(sudo wg-quick up:*)",
+      "Bash(sudo cat:*)",
+      "Bash(sudo WG_QUICK_USERSPACE_IMPLEMENTATION=boringtun wg-quick up:*)",
+      "Bash(sudo TABLE=auto wg-quick up:*)",
+      "Bash(curl:*)",
+      "Bash(ping6:*)",
+      "Bash(sudo rm:*)",
+      "Bash(ip:*)",
+      "Bash(sudo ip:*)",
+      "Bash(sudo ip link:*)",
+      "Bash(awk:*)",
+      "Bash(sudo wg set:*)",
+      "Bash(if ping6 -c 2 -W 2 2a01:4f8:c014:a7cb::100)",
+      "Bash(then echo '✅ YES!')",
+      "Bash(else echo '❌ NO')",
+      "Bash(fi)",
+      "Bash(if ping6 -c 2 -W 2 2001:4860:4860::8888)",
+      "Bash(else echo '❌ NO - MikroTik BLOCKS it!')",
+      "Bash(sudo ls:*)",
+      "Bash(docker inspect:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
